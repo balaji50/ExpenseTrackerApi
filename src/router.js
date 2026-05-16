@@ -44,4 +44,4 @@ let requestHandler = (req, res) => {
     }
 }
 
-module.exports = {handler: requestHandler, someText: 'some text'};
+module.exports = {handler: requestHandler};

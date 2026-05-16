@@ -1,0 +1,24 @@
+{
+  "name": "expensetrackerapi",
+  "version": "1.0.0",
+  "description": "Expense Tracker REST API built with Node.js and Express.js",
+  "homepage": "https://github.com/balaji50/ExpenseTrackerApi#readme",
+  "bugs": {
+    "url": "https://github.com/balaji50/ExpenseTrackerApi/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/balaji50/ExpenseTrackerApi.git"
+  },
+  "license": "ISC",
+  "author": "Balaji",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon src/server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
